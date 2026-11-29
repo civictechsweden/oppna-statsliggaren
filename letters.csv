@@ -16292,6 +16292,7 @@ rbid,original_rbid,type,date,year,category,name,department,expenditure_areas,reg
 27507,26054,Ändringsbeslut,2026-06-25,2026,Anslag,4:1,Arbetsmarknadsdepartementet,13,A2026/00695,True,
 27508,25821,Ändringsbeslut,2026-08-20,2026,Myndighet,Vetenskapsrådet,Utbildningsdepartementet,16,U2026/01482;U2026/00170,True,498
 27509,25810,Ändringsbeslut,2026-06-25,2026,Anslag,1:6,Socialdepartementet,9,S2026/01410,True,
+27510,26032,Ändringsbeslut,2026-11-19,2026,Anslag,1:14,Socialdepartementet,9,S2026/02226,True,
 27512,25837,Ändringsbeslut,2026-07-02,2026,Myndighet,Myndigheten för civilt försvar,Försvarsdepartementet,6,Fö2026/00987;Fö2026/01112,True,1142
 27513,25780,Ändringsbeslut,2026-08-27,2026,Myndighet,Tillväxtverket,Klimat- och näringslivsdepartementet,24,KN2026/01706,True,1157
 27514,26057,Ändringsbeslut,2026-09-03,2026,Myndighet,Migrationsverket,Justitiedepartementet,8,Ju2026/02002,True,189
@@ -16314,6 +16315,7 @@ rbid,original_rbid,type,date,year,category,name,department,expenditure_areas,reg
 27535,25867,Ändringsbeslut,2026-09-03,2026,Myndighet,Livsmedelsverket,Landsbygds- och infrastrukturdepartementet,23,LI2026/01591,True,194
 27536,26048,Ändringsbeslut,2026-08-27,2026,Anslag,3:1,Arbetsmarknadsdepartementet,13,A2026/00824,True,
 27538,25774,Ändringsbeslut,2026-08-27,2026,Myndighet,Statens jordbruksverk,Landsbygds- och infrastrukturdepartementet,23,LI2026/01546,True,292
+27539,26030,Ändringsbeslut,2026-11-19,2026,Myndighet,Boverket,Landsbygds- och infrastrukturdepartementet,18,LI2026/02008,True,295
 27542,25783,Ändringsbeslut,2026-09-03,2026,Myndighet,Myndigheten för digital förvaltning,Finansdepartementet,22,Fi2026/01846,True,1209
 27545,25767,Ändringsbeslut,2026-09-03,2026,Myndighet,Exportkreditnämnden,Utrikesdepartementet,7;24,UD2026/13238,True,469
 27546,26013,Ändringsbeslut,2026-09-03,2026,Myndighet,Forum för levande historia,Kulturdepartementet,17,Ku2026/00698,True,1021
@@ -16331,13 +16333,16 @@ rbid,original_rbid,type,date,year,category,name,department,expenditure_areas,reg
 27571,25774,Ändringsbeslut,2026-10-22,2026,Myndighet,Statens jordbruksverk,Landsbygds- och infrastrukturdepartementet,23,LI2026/01693 (delvis);LI2026/01833,True,292
 27572,25710,Ändringsbeslut,2026-10-15,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/15648,True,88
 27573,25989,Ändringsbeslut,2026-10-15,2026,Anslag,1:1,Utrikesdepartementet,7,UD2026/15651,True,
+27578,25971,Ändringsbeslut,2026-11-12,2026,Myndighet,Bolagsverket,Klimat- och näringslivsdepartementet,24,KN2026/02145,True,1110
 27580,25761,Ändringsbeslut,2026-10-29,2026,Anslag,1:1,Utrikesdepartementet,7,UD2026/16380,True,
 27582,26037,Ändringsbeslut,2026-11-12,2026,Anslag,1:1,Landsbygds- och infrastrukturdepartementet,19,LI2026/01963,True,
 27583,25707,Ändringsbeslut,2026-11-05,2026,Myndighet,Universitets- och högskolerådet,Utbildningsdepartementet,16,U2026/01863,True,1187
 27587,26091,Ändringsbeslut,2026-11-12,2026,Anslag,1:1,Finansdepartementet,27,Fi2025/02367 (delvis),True,
 27588,26104,Ändringsbeslut,2026-11-12,2026,Myndighet,Försäkringskassan,Socialdepartementet,9;10;12,S2026/02189,True,1112
+27589,25692,Ändringsbeslut,2026-11-26,2026,Myndighet,Statens institutionsstyrelse,Socialdepartementet,9,S2026/02173;S2026/02179,True,353
 27590,25710,Ändringsbeslut,2026-10-29,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/16379,True,88
 27596,25854,Ändringsbeslut,2026-11-12,2026,Anslag,1:17,Klimat- och näringslivsdepartementet,20,KN2026/02147,True,
+27599,26058,Ändringsbeslut,2026-11-19,2026,Anslag,1:5,Socialdepartementet,9,S2026/02227,True,
 27602,26050,Ändringsbeslut,2026-11-12,2026,Myndighet,Försvarsmakten,Försvarsdepartementet,6,Fö2026/01629,True,481
 27786,25738,Ändringsbeslut,2026-11-19,2026,Anslag,1:14,Försvarsdepartementet,6,Fö2026/01657,True,
 27864,25710,Ändringsbeslut,2026-11-19,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/17501,True,88
