@@ -16352,7 +16352,11 @@ rbid,original_rbid,type,date,year,category,name,department,expenditure_areas,reg
 27773,25761,Ändringsbeslut,2026-12-03,2026,Anslag,1:1,Utrikesdepartementet,7,UD2026/18215,True,
 27786,25738,Ändringsbeslut,2026-11-19,2026,Anslag,1:14,Försvarsdepartementet,6,Fö2026/01657,True,
 27864,25710,Ändringsbeslut,2026-11-19,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/17501,True,88
+28966,25887,Ändringsbeslut,2026-12-15,2026,Anslag,1:5,Klimat- och näringslivsdepartementet,24,KN2026/02331 (delvis);KN2026/02373,True,
 28975,26057,Ändringsbeslut,2026-11-26,2026,Myndighet,Migrationsverket,Justitiedepartementet,8,Ju2026/02571,True,189
+28977,28977,Regleringsbrev,2026-12-17,2027,Myndighet,Försvarsmakten,Försvarsdepartementet,6,Fö2025/01600;Fö2025/01862;Fö2026/00402,True,481
+28978,28978,Regleringsbrev,2026-12-17,2027,Myndighet,Ekobrottsmyndigheten,Justitiedepartementet,4,Ju2026/00265;Ju2026/02754 (delvis),True,303
+28979,25971,Ändringsbeslut,2026-12-15,2026,Myndighet,Bolagsverket,Klimat- och näringslivsdepartementet,24,KN2026/02331 (delvis);KN2026/02372,True,1110
 28987,25861,Ändringsbeslut,2026-12-15,2026,Anslag,1:1,Utrikesdepartementet,7,UD2026/18607;UD2026/18956,True,
 28994,25710,Ändringsbeslut,2026-12-03,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/18213,True,88
 28997,25935,Ändringsbeslut,2026-12-10,2026,Myndighet,Försvarets materielverk,Försvarsdepartementet,6,Fö2026/00127 (delvis);Fö2026/01785 (delvis);Fö2026/01789,True,472
