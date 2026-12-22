@@ -16366,11 +16366,15 @@ rbid,original_rbid,type,date,year,category,name,department,expenditure_areas,reg
 27946,27946,Regleringsbrev,2026-12-17,2027,Anslag,1:21,Landsbygds- och infrastrukturdepartementet,23,LI2026/02205 (delvis);LI2026/02229,True,
 27950,25746,Ändringsbeslut,2026-12-17,2026,Anslag,"1:1, 1:2 och 1:3",Finansdepartementet,25,Fi2026/02275 (delvis),True,
 28966,25887,Ändringsbeslut,2026-12-15,2026,Anslag,1:5,Klimat- och näringslivsdepartementet,24,KN2026/02331 (delvis);KN2026/02373,True,
+28972,28972,Regleringsbrev,2026-12-17,2027,Myndighet,Försäkringskassan,Socialdepartementet,9;10;12,S2026/00539;S2026/00680;S2026/02423 (delvis),True,1112
 28975,26057,Ändringsbeslut,2026-11-26,2026,Myndighet,Migrationsverket,Justitiedepartementet,8,Ju2026/02571,True,189
 28977,28977,Regleringsbrev,2026-12-17,2027,Myndighet,Försvarsmakten,Försvarsdepartementet,6,Fö2025/01600;Fö2025/01862;Fö2026/00402,True,481
 28978,28978,Regleringsbrev,2026-12-17,2027,Myndighet,Ekobrottsmyndigheten,Justitiedepartementet,4,Ju2026/00265;Ju2026/02754 (delvis),True,303
 28979,25971,Ändringsbeslut,2026-12-15,2026,Myndighet,Bolagsverket,Klimat- och näringslivsdepartementet,24,KN2026/02331 (delvis);KN2026/02372,True,1110
+28980,25810,Ändringsbeslut,2026-12-17,2026,Anslag,1:6,Socialdepartementet,9,S2026/02436,True,
 28987,25861,Ändringsbeslut,2026-12-15,2026,Anslag,1:1,Utrikesdepartementet,7,UD2026/18607;UD2026/18956,True,
+28991,26104,Ändringsbeslut,2026-12-17,2026,Myndighet,Försäkringskassan,Socialdepartementet,9;10;12,S2026/02372 (delvis);S2026/02435,True,1112
 28994,25710,Ändringsbeslut,2026-12-03,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/18213,True,88
+28995,25855,Ändringsbeslut,2026-12-17,2026,Myndighet,Folkhälsomyndigheten,Socialdepartementet,9,S2026/02249;S2026/02426,True,1194
 28997,25935,Ändringsbeslut,2026-12-10,2026,Myndighet,Försvarets materielverk,Försvarsdepartementet,6,Fö2026/00127 (delvis);Fö2026/01785 (delvis);Fö2026/01789,True,472
 29024,25710,Ändringsbeslut,2026-12-17,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/19107,True,88
