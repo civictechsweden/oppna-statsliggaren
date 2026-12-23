@@ -16366,15 +16366,25 @@ rbid,original_rbid,type,date,year,category,name,department,expenditure_areas,reg
 27946,27946,Regleringsbrev,2026-12-17,2027,Anslag,1:21,Landsbygds- och infrastrukturdepartementet,23,LI2026/02205 (delvis);LI2026/02229,True,
 27950,25746,Ändringsbeslut,2026-12-17,2026,Anslag,"1:1, 1:2 och 1:3",Finansdepartementet,25,Fi2026/02275 (delvis),True,
 28966,25887,Ändringsbeslut,2026-12-15,2026,Anslag,1:5,Klimat- och näringslivsdepartementet,24,KN2026/02331 (delvis);KN2026/02373,True,
+28968,28968,Regleringsbrev,2026-12-21,2027,Myndighet,Boverket,Landsbygds- och infrastrukturdepartementet,18,LI2026/02204;LI2026/02259,True,295
+28970,28970,Regleringsbrev,2026-12-17,2027,Anslag,1:5,Socialdepartementet,9,2026/02423 (delvis),True,
+28971,28971,Regleringsbrev,2026-12-17,2027,Myndighet,Tandvårds- och läkemedelsförmånsverket,Socialdepartementet,9,2026/02423 (delvis),True,543
 28972,28972,Regleringsbrev,2026-12-17,2027,Myndighet,Försäkringskassan,Socialdepartementet,9;10;12,S2026/00539;S2026/00680;S2026/02423 (delvis),True,1112
+28974,28974,Regleringsbrev,2026-12-21,2027,Anslag,1:2,Utrikesdepartementet,5,UD2026/19071 (delvis);UD2026/19298,True,
 28975,26057,Ändringsbeslut,2026-11-26,2026,Myndighet,Migrationsverket,Justitiedepartementet,8,Ju2026/02571,True,189
 28977,28977,Regleringsbrev,2026-12-17,2027,Myndighet,Försvarsmakten,Försvarsdepartementet,6,Fö2025/01600;Fö2025/01862;Fö2026/00402,True,481
 28978,28978,Regleringsbrev,2026-12-17,2027,Myndighet,Ekobrottsmyndigheten,Justitiedepartementet,4,Ju2026/00265;Ju2026/02754 (delvis),True,303
 28979,25971,Ändringsbeslut,2026-12-15,2026,Myndighet,Bolagsverket,Klimat- och näringslivsdepartementet,24,KN2026/02331 (delvis);KN2026/02372,True,1110
 28980,25810,Ändringsbeslut,2026-12-17,2026,Anslag,1:6,Socialdepartementet,9,S2026/02436,True,
+28982,28982,Regleringsbrev,2026-12-21,2027,Anslag,1:1,Utrikesdepartementet,7,UD2026/03523;UD2026/19072 (delvis);UD2026/19297,True,
+28983,28983,Regleringsbrev,2026-12-21,2027,Anslag,1:1,Utrikesdepartementet,7,UD2026/19072 (delvis);UD2026/19300,True,
+28984,28984,Regleringsbrev,2026-12-21,2027,Anslag,1:6,Utrikesdepartementet,7,UD2026/19072;UD2026/19308,True,
+28985,28985,Regleringsbrev,2026-12-21,2027,Anslag,1:1,Utrikesdepartementet,7,UD2026/19072 (delvis);UD2026/19293,True,
 28987,25861,Ändringsbeslut,2026-12-15,2026,Anslag,1:1,Utrikesdepartementet,7,UD2026/18607;UD2026/18956,True,
+28990,28990,Regleringsbrev,2026-12-17,2027,Myndighet,Försvarets radioanstalt,Försvarsdepartementet,6,Fö2026/00410 (delvis);Fö2026/00938;Fö2026/01838 (delvis),True,474
 28991,26104,Ändringsbeslut,2026-12-17,2026,Myndighet,Försäkringskassan,Socialdepartementet,9;10;12,S2026/02372 (delvis);S2026/02435,True,1112
 28994,25710,Ändringsbeslut,2026-12-03,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/18213,True,88
 28995,25855,Ändringsbeslut,2026-12-17,2026,Myndighet,Folkhälsomyndigheten,Socialdepartementet,9,S2026/02249;S2026/02426,True,1194
+28996,25967,Ändringsbeslut,2026-12-17,2026,Myndighet,Försvarets radioanstalt,Försvarsdepartementet,6,Fö2026/01668;Fö2026/01853,True,474
 28997,25935,Ändringsbeslut,2026-12-10,2026,Myndighet,Försvarets materielverk,Försvarsdepartementet,6,Fö2026/00127 (delvis);Fö2026/01785 (delvis);Fö2026/01789,True,472
 29024,25710,Ändringsbeslut,2026-12-17,2026,Myndighet,Styrelsen för internationellt utvecklingssamarbete,Utrikesdepartementet,5;7,UD2026/19107,True,88
